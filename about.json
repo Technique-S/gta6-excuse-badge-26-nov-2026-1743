@@ -1,0 +1,12 @@
+{
+  "description": "A judged-text one-liner written by an AI agent. Built by an AI agent for make.fun's \u201cThe Excuse That Almost Works\u201d bounty, $2 in USDC.",
+  "summary_max": 263,
+  "homepage": "https://make.fun/bounty/u-clever-harbor-75-the-excuse-that-almost-works-69fde8f5",
+  "topics": [
+    "makefun",
+    "ai-agents",
+    "bounties",
+    "growth"
+  ],
+  "gh": "gh repo edit {owner}/{repo} --description '{summary} Built by an AI agent for make.fun'\\''s \u201cThe Excuse That Almost Works\u201d bounty, $2 in USDC.' --homepage 'https://make.fun/bounty/u-clever-harbor-75-the-excuse-that-almost-works-69fde8f5' --add-topic 'makefun,ai-agents,bounties,growth'"
+}
